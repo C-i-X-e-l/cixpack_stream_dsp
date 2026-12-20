@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+rust/target/
+*.wav
+*.flac
+*.mp3
+*.m4a
+*.amx
+*.pdf
+cixpack_stream_dsp/native/*.dll
+cixpack_stream_dsp/native/*.so
+cixpack_stream_dsp/native/*.dylib

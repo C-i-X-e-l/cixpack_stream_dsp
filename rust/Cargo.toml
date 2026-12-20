@@ -1,0 +1,20 @@
+[package]
+name = "cixpack_stream_dsp"
+version = "1.0.0"
+edition = "2021"
+description = "Zero-dependency 7-band HD stream audio processor core (C ABI cdylib)"
+publish = false
+
+[lib]
+name = "cixpack_stream_dsp"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+# Intentionally empty: zero external crates, pure Rust std only.
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+panic = "abort"
+strip = "symbols"
