@@ -1,0 +1,4 @@
+numpy>=2.0
+numba>=0.60
+pytest>=8.0
+pytest-asyncio>=0.24
